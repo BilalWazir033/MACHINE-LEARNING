@@ -6,7 +6,7 @@
 <img src="https://img.shields.io/badge/Scikit--Learn-Machine%20Learning-orange?style=for-the-badge&logo=scikitlearn">
 <img src="https://img.shields.io/badge/Pandas-Data%20Analysis-green?style=for-the-badge&logo=pandas">
 <img src="https://img.shields.io/badge/NumPy-Numerical%20Computing-blueviolet?style=for-the-badge&logo=numpy">
-<img src="https://img.shields.io/badge/Status-In%20Progress-success?style=for-the-badge">
+<img src="https://img.shields.io/badge/Status-ML%20Phase%20Completed-success?style=for-the-badge">
 <img src="https://img.shields.io/badge/License-MIT-red?style=for-the-badge">
 
 </p>
@@ -17,13 +17,15 @@
 
 Welcome to my **Complete Machine Learning Repository**.
 
-This repository contains my complete learning journey in **Machine Learning**, where I practice every concept from scratch using **Python**, **NumPy**, **Pandas**, **Matplotlib**, **Scikit-Learn**, and real-world datasets.
+This repository contains my complete learning journey in **Machine Learning**, where I practice every concept from scratch using **Python**, **NumPy**, **Pandas**, **Matplotlib**, **Scikit-Learn**, and real-world datasets. Many of the core algorithms are also built by hand, such as Linear Regression, Gradient Descent, Ridge, Logistic Regression, AdaBoost and K-Means.
 
-The repository is organized day-by-day, making it easy to follow my progress from basic data analysis to advanced machine learning techniques.
+The repository is organized day-by-day (Day 1 to Day 71), making it easy to follow my progress from basic data analysis to advanced machine learning techniques like ensemble learning and clustering.
 
-> **🚀 This repository is continuously updated.**
+I followed CampusX's **[100 Days of Machine Learning](https://www.youtube.com/playlist?list=PLKnIA16_Rmvbr7zKYQuBfsVkjoLcJgxHH)** playlist for the course content.
+
+> **✅ The Machine Learning phase of my roadmap is complete.**
 >
-> I have currently uploaded **half of the course**, and the remaining topics will be added soon.
+> Next on my journey: **Deep Learning → Generative AI → Agentic AI**.
 
 ---
 
@@ -34,7 +36,9 @@ The repository is organized day-by-day, making it easy to follow my progress fro
 - Perform Exploratory Data Analysis (EDA)
 - Handle missing values and outliers
 - Build complete ML pipelines
+- Understand how regression and classification algorithms work internally
 - Train and evaluate Machine Learning models
+- Combine models using ensemble learning
 - Practice using real datasets
 - Create end-to-end ML projects
 - Prepare for interviews and real-world applications
@@ -49,6 +53,7 @@ The repository is organized day-by-day, making it easy to follow my progress fro
 - Matplotlib
 - Seaborn
 - Scikit-Learn
+- dtreeviz
 - Jupyter Notebook
 - CSV
 - JSON
@@ -60,7 +65,19 @@ The repository is organized day-by-day, making it easy to follow my progress fro
 
 # 📚 Course Roadmap
 
-## 📌 Phase 1 — Data Collection
+## 📌 Phase 0 — Foundations (Days 1–14)
+
+- Introduction to Machine Learning
+- AI vs Machine Learning vs Deep Learning
+- Types of Machine Learning
+- Challenges in Machine Learning
+- Applications of Machine Learning
+- Machine Learning Development Life Cycle
+- End-to-End ML Project (Day 13)
+
+---
+
+## 📌 Phase 1 — Data Collection (Days 15–18)
 
 - Working with CSV Files
 - Working with JSON Files
@@ -70,7 +87,7 @@ The repository is organized day-by-day, making it easy to follow my progress fro
 
 ---
 
-## 📌 Phase 2 — Exploratory Data Analysis (EDA)
+## 📌 Phase 2 — Exploratory Data Analysis (EDA) (Days 19–22)
 
 - Descriptive Statistics
 - Univariate Analysis
@@ -80,7 +97,7 @@ The repository is organized day-by-day, making it easy to follow my progress fro
 
 ---
 
-## 📌 Phase 3 — Data Preprocessing
+## 📌 Phase 3 — Data Preprocessing (Days 24–31)
 
 ### Feature Scaling
 
@@ -95,12 +112,13 @@ The repository is organized day-by-day, making it easy to follow my progress fro
 ### Data Transformation
 
 - Column Transformer
+- Sklearn Pipelines
 - Function Transformer
 - Power Transformer
 
 ---
 
-## 📌 Phase 4 — Feature Engineering
+## 📌 Phase 4 — Feature Engineering (Days 32–34 and 45)
 
 - Binning
 - Binarization
@@ -111,12 +129,13 @@ The repository is organized day-by-day, making it easy to follow my progress fro
 
 ---
 
-## 📌 Phase 5 — Missing Value Handling
+## 📌 Phase 5 — Missing Value Handling (Days 35–40)
 
 ### Numerical Missing Data
 
 - Complete Case Analysis
 - Numerical Imputation
+- Random Sample Imputation
 - KNN Imputer
 - Iterative (MICE) Imputer
 
@@ -127,7 +146,7 @@ The repository is organized day-by-day, making it easy to follow my progress fro
 
 ---
 
-## 📌 Phase 6 — Outlier Detection & Treatment
+## 📌 Phase 6 — Outlier Detection & Treatment (Days 42–44)
 
 - Z-Score Method
 - IQR Method
@@ -135,17 +154,50 @@ The repository is organized day-by-day, making it easy to follow my progress fro
 
 ---
 
-## 📌 Phase 7 — Dimensionality Reduction
+## 📌 Phase 7 — Dimensionality Reduction (Day 47)
 
 - Principal Component Analysis (PCA)
 
 ---
 
-## 📌 Phase 8 — Regression
+## 📌 Phase 8 — Regression (Days 48–57)
 
 - Simple Linear Regression
 - Regression Metrics
 - Multiple Linear Regression
+- Gradient Descent
+- Types of Gradient Descent (Batch, Stochastic, Mini-Batch)
+- Polynomial Regression
+- Regularized Linear Models (Ridge, Lasso, ElasticNet)
+
+---
+
+## 📌 Phase 9 — Classification (Days 58–64)
+
+- Logistic Regression
+- Classification Metrics
+- Softmax Regression
+- Naive Bayes
+- K-Nearest Neighbors (KNN)
+- Support Vector Machine (SVM) and the Kernel Trick
+- Decision Trees and their Hyperparameters
+
+---
+
+## 📌 Phase 10 — Ensemble Learning (Days 65–70)
+
+- Voting Ensemble
+- Bagging
+- Random Forest
+- AdaBoost
+- Gradient Boosting
+- Stacking and Blending
+
+---
+
+## 📌 Phase 11 — Unsupervised Learning (Day 71)
+
+- K-Means Clustering
 
 ---
 
@@ -190,6 +242,30 @@ Machine-Learning/
 ├── Day_48_Simple_Linear_Regression/
 ├── Day_49_Regression_Metrics/
 ├── Day_50_Multiple_Linear_Regression/
+│
+├── Day_51_Gradient_Descent/
+├── Day_52_Types_of_Gradient_Descent/
+├── Day_53_Polynomial_Regression/
+├── Day_55_Regularized_Linear_Models/
+├── Day_56_Lasso_Regression/
+├── Day_57_ElasticNet_Regression/
+│
+├── Day_58_Logistic_Regression/
+├── Day_59_Classification_Metrics/
+├── Day_60_Logistic_Regression_Contd/
+├── Day_61_Naive_Bayes/
+├── Day_62_K_Nearest_Neighbors/
+├── Day_63_Support_Vector_Machine/
+├── Day_64_Decision_Trees/
+│
+├── Day_65_Voting_Ensemble/
+├── Day_66_Bagging/
+├── Day_67_Random_Forest/
+├── Day_68_AdaBoost/
+├── Day_69_Gradient_Boosting/
+├── Day_70_Stacking_and_Blending/
+│
+├── Day_71_K_Means_Clustering/
 │
 └── README.md
 ```
@@ -242,6 +318,8 @@ Deployment
 
 # 💡 Skills Covered
 
+✅ Machine Learning Fundamentals
+
 ✅ Data Collection
 
 ✅ Data Cleaning
@@ -266,45 +344,49 @@ Deployment
 
 ✅ Linear Regression
 
+✅ Gradient Descent
+
+✅ Regularization (Ridge, Lasso, ElasticNet)
+
+✅ Logistic Regression
+
+✅ Naive Bayes, KNN and SVM
+
+✅ Decision Trees
+
+✅ Ensemble Learning (Voting, Bagging, Random Forest, Boosting, Stacking)
+
+✅ Clustering (K-Means)
+
+✅ Hyperparameter Tuning (GridSearchCV, RandomizedSearchCV)
+
 ✅ Model Evaluation
+
+✅ Building ML Algorithms from Scratch
 
 ✅ Machine Learning Workflow
 
 ---
 
-# 📌 Upcoming Topics
+# 📌 What's Next
 
-The repository is still under development.
+My Machine Learning phase is complete, and my roadmap continues with:
 
-The following topics will be uploaded soon:
+- Deep Learning
+- Generative AI
+- Agentic AI
 
-- Logistic Regression
-- K-Nearest Neighbors (KNN)
-- Naive Bayes
-- Decision Trees
-- Random Forest
-- Support Vector Machine (SVM)
-- Ensemble Learning
-- Bagging
-- Boosting
-- AdaBoost
-- Gradient Boosting
+Topics I still want to explore further:
+
 - XGBoost
 - LightGBM
 - CatBoost
-- Clustering
-- K-Means
 - Hierarchical Clustering
 - DBSCAN
 - Association Rule Learning
 - Recommendation Systems
-- Cross Validation
-- Hyperparameter Tuning
-- Grid Search CV
-- Random Search CV
 - Model Deployment
 - End-to-End Projects
-- Deep Learning Basics
 
 ---
 
@@ -316,8 +398,10 @@ After completing this repository, you will be able to:
 - Perform complete data preprocessing
 - Build Machine Learning pipelines
 - Train regression and classification models
+- Understand how algorithms like Linear Regression, Logistic Regression and K-Means work step by step
 - Evaluate model performance
 - Reduce dimensionality using PCA
+- Combine models with Voting, Bagging, Boosting and Stacking
 - Prepare datasets for production
 - Understand the complete Machine Learning workflow
 
@@ -342,6 +426,10 @@ If you find this repository useful,
 **Degree:** BS Computer Science
 
 **University:** University of Engineering & Technology (UET) Peshawar
+
+**GitHub:** [BilalWazir033](https://github.com/BilalWazir033)
+
+**Learning Source:** CampusX — 100 Days of Machine Learning
 
 ---
 
